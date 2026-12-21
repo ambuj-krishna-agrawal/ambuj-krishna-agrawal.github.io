@@ -1,6 +1,6 @@
 import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faEye, faEnvelope } from "@fortawesome/free-solid-svg-icons";
+import { faEye, faEnvelope, faGraduationCap } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
 
 import StatusChip from "../common/statusChip";
@@ -61,7 +61,7 @@ const HeroBlock = () => (
 						target="_blank"
 						rel="noreferrer"
 					>
-						Scholar
+						<FontAwesomeIcon icon={faGraduationCap} /> Scholar
 					</a>
 				)}
 				{PROFILE.socials.topmate && (

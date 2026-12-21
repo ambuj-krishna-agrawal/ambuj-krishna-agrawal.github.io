@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "id": "cobovla",
+      "title": "CoBoVLA: Decoupling Language from Action with Discrete Codes for Robust and Interpretable Robot Manipulation",
+      "date": "Nov 2026",
+      "authors": "Mehul Arora, Dhruv Agarwal, Ambuj Agrawal",
+      "link": "https://arxiv.org/abs/2611.22395",
+      "category": "Robotics",
+      "status": "published",
+      "featured": true,
+      "description": [
+        "A robot model that separates understanding an instruction from carrying out the action, so reworded commands stay more reliable."
+      ],
+      "keywords": [
+        "CoBoVLA",
+        "VLA",
+        "Robot Manipulation",
+        "LIBERO",
+        "Ambuj Agrawal"
+      ]
+    },
+    {
       "id": "cmu-matm",
       "title": "Multi-Agent Transactive Memory",
       "date": "Aug 2025 \u2013 May 2026",

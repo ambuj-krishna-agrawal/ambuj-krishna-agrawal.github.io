@@ -43,7 +43,7 @@ const Articles = () => {
 				<div className="content-wrapper page-inner">
 					<h1 className="title">Research</h1>
 					<p className="subtitle">
-						Notes on evaluation, speech, agents, and earlier vision work.
+						Papers and notes on agents, evaluation, speech, robotics, and earlier vision work.
 					</p>
 
 					<div className="research-filter">

@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 import { Helmet } from "react-helmet";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope, faGraduationCap } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
 
 import NavBar from "../components/common/navBar";
@@ -60,7 +60,7 @@ const About = () => {
 								</a>
 								{PROFILE.socials.scholar && (
 									<a className="about-contact-line" href={PROFILE.socials.scholar} target="_blank" rel="noreferrer">
-										Scholar
+										<FontAwesomeIcon icon={faGraduationCap} /> Scholar
 									</a>
 								)}
 								{PROFILE.socials.topmate && (
