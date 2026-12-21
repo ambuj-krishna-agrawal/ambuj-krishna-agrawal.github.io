@@ -13,3 +13,9 @@
 	border-left: 2px dashed var(--rule);
 	margin-left: 6px;
 }
+@media (max-width: 480px) {
+	.research-timeline {
+		padding-left: 12px;
+		margin-left: 4px;
+	}
+}

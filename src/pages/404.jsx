@@ -1,16 +1,13 @@
-import React, { useEffect } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
 import NavBar from "../components/common/navBar";
-import { PROFILE } from "../lib/content";
+import Seo from "../components/common/seo";
 
 import "./styles/404.css";
 
-const Notfound = () => {
-	useEffect(() => {
-		document.title = `404 | ${PROFILE.name}`;
-	}, []);
-
-	return (
+const Notfound = () => (
+	<>
+		<Seo page="notfound" path="/404" />
 		<div className="page-content">
 			<NavBar />
 			<div className="content-wrapper page-inner nf">
@@ -22,7 +19,7 @@ const Notfound = () => {
 				<Link to="/" className="btn-primary">Take me home →</Link>
 			</div>
 		</div>
-	);
-};
+	</>
+);
 
 export default Notfound;

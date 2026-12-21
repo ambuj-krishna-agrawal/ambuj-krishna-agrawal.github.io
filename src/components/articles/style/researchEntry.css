@@ -87,3 +87,11 @@
 	gap: 6px;
 	align-items: center;
 }
+
+@media (max-width: 480px) {
+	.re {
+		padding: 16px 16px 16px 28px;
+		margin-left: 12px;
+	}
+	.re-title { font-size: 1.08rem; }
+}

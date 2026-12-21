@@ -1,30 +1,24 @@
 import React, { useEffect } from "react";
-import { Helmet } from "react-helmet";
-
 import NavBar from "../components/common/navBar";
 import Footer from "../components/common/footer";
+import Seo from "../components/common/seo";
 import ProductCard from "../components/mlprojects/productCard";
 import FeaturedProduct from "../components/mlprojects/featuredProduct";
 import Reveal from "../components/common/reveal";
 
-import { AI_PRODUCTS, seoFor } from "../lib/content";
+import { AI_PRODUCTS } from "../lib/content";
 
 import "./styles/mlprojects.css";
 
 const MLProjects = () => {
 	useEffect(() => { window.scrollTo(0, 0); }, []);
 
-	const s = seoFor("ai-products");
 	const launched = AI_PRODUCTS.filter((p) => p.launched);
 	const drafts = AI_PRODUCTS.filter((p) => !p.launched);
 
 	return (
 		<>
-			<Helmet>
-				<title>{s.title}</title>
-				<meta name="description" content={s.description} />
-				<meta name="keywords" content={(s.keywords || []).join(", ")} />
-			</Helmet>
+			<Seo page="ai-products" path="/mlprojects" />
 
 			<div className="page-content">
 				<NavBar active="mlprojects" />

@@ -1,32 +1,38 @@
 {
   "home": {
     "title": "Ambuj Krishna Agrawal — Machine Learning Engineer",
-    "description": "Machine Learning Engineer at Snowflake. Portfolio, research, and AI products.",
-    "keywords": ["Ambuj Krishna Agrawal", "Machine Learning Engineer", "Snowflake", "CMU", "LLM Evaluation"]
+    "description": "Ambuj Krishna Agrawal is a Machine Learning Engineer at Snowflake in Menlo Park. Research, AI products, and engineering work on agents and evaluation.",
+    "keywords": ["Ambuj Krishna Agrawal", "Machine Learning Engineer", "Snowflake", "CMU", "LLM Evaluation", "AI Agents"]
   },
   "about": {
     "title": "About — Ambuj Krishna Agrawal",
-    "description": "About Ambuj: Machine Learning Engineer, researcher, and builder — background, interests and how to reach me.",
-    "keywords": ["Ambuj", "About", "Machine Learning Engineer"]
+    "description": "About Ambuj Krishna Agrawal, Machine Learning Engineer at Snowflake. Background, research, and how to get in touch.",
+    "keywords": ["Ambuj Krishna Agrawal", "About", "Machine Learning Engineer", "Snowflake", "Carnegie Mellon"]
   },
   "research": {
     "title": "Research — Ambuj Krishna Agrawal",
-    "description": "Papers and research projects across agents, evaluation, speech, robotics, and earlier vision work.",
-    "keywords": ["ML Research", "LLM Evaluation", "Agents", "Speech", "Robotics"]
+    "description": "Papers and research by Ambuj Krishna Agrawal on agents, evaluation, speech, robotics, and earlier vision work, including Multi-Agent Transactive Memory and CoBoVLA.",
+    "keywords": ["Ambuj Krishna Agrawal", "ML Research", "LLM Evaluation", "Agents", "Speech", "Robotics", "CoBoVLA", "Multi-Agent Transactive Memory"]
   },
   "ai-products": {
     "title": "AI Products — Ambuj Krishna Agrawal",
-    "description": "AI products and startups built with real users in mind.",
-    "keywords": ["AI Products", "AI Startups", "Full-stack AI"]
+    "description": "AI products built by Ambuj Krishna Agrawal, including AgentLab for replaying agent runs and Gaplens for reading technical papers.",
+    "keywords": ["Ambuj Krishna Agrawal", "AI Products", "AgentLab", "Gaplens", "Full-stack AI"]
   },
   "projects": {
     "title": "Engineering — Ambuj Krishna Agrawal",
-    "description": "Engineering work and hackathon projects across CRED, LinkedIn and personal builds.",
-    "keywords": ["Backend", "Security", "CRED", "LinkedIn", "Hackathons"]
+    "description": "Engineering work by Ambuj Krishna Agrawal across CRED, LinkedIn, hackathons, and side builds.",
+    "keywords": ["Ambuj Krishna Agrawal", "Backend", "Security", "CRED", "LinkedIn", "Hackathons"]
   },
   "contact": {
     "title": "Contact — Ambuj Krishna Agrawal",
-    "description": "The inbox is quiet and always open — research chats, hiring, or a quick hello.",
-    "keywords": ["Contact", "Email", "Ambuj"]
+    "description": "Contact Ambuj Krishna Agrawal for research chats, hiring, or a quick hello. Based in Menlo Park, CA.",
+    "keywords": ["Contact", "Email", "Ambuj Krishna Agrawal", "Menlo Park"]
+  },
+  "notfound": {
+    "title": "Page not found — Ambuj Krishna Agrawal",
+    "description": "This page is not on Ambuj Krishna Agrawal's site.",
+    "keywords": ["Ambuj Krishna Agrawal"],
+    "robots": "noindex, follow"
   }
 }

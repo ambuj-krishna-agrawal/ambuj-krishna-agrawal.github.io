@@ -1,13 +1,13 @@
 import React, { useEffect, useState } from "react";
-import { Helmet } from "react-helmet";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faEnvelope, faClock } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope, faClock, faGraduationCap } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
 
 import NavBar from "../components/common/navBar";
 import Footer from "../components/common/footer";
+import Seo from "../components/common/seo";
 
-import { PROFILE, seoFor } from "../lib/content";
+import { PROFILE } from "../lib/content";
 
 import "./styles/contact.css";
 
@@ -35,16 +35,11 @@ const useLocalTime = (tz) => {
 
 const Contact = () => {
 	useEffect(() => { window.scrollTo(0, 0); }, []);
-	const s = seoFor("contact");
 	const localTime = useLocalTime(PROFILE.timezone);
 
 	return (
 		<>
-			<Helmet>
-				<title>{s.title}</title>
-				<meta name="description" content={s.description} />
-				<meta name="keywords" content={(s.keywords || []).join(", ")} />
-			</Helmet>
+			<Seo page="contact" path="/contact" />
 
 			<div className="page-content">
 				<NavBar active="contact" />
@@ -77,6 +72,24 @@ const Contact = () => {
 								<div className="contact-card-value">ambuj-krishna-agrawal</div>
 							</div>
 						</a>
+						{PROFILE.socials.scholar && (
+							<a className="contact-card" href={PROFILE.socials.scholar} target="_blank" rel="noreferrer">
+								<FontAwesomeIcon icon={faGraduationCap} />
+								<div>
+									<div className="contact-card-label">Scholar</div>
+									<div className="contact-card-value">Papers and citations</div>
+								</div>
+							</a>
+						)}
+						{PROFILE.socials.topmate && (
+							<a className="contact-card" href={PROFILE.socials.topmate} target="_blank" rel="noreferrer">
+								<img className="contact-card-img" src="/topmate.png" alt="" />
+								<div>
+									<div className="contact-card-label">Topmate</div>
+									<div className="contact-card-value">Book a call</div>
+								</div>
+							</a>
+						)}
 					</div>
 
 					<div className="contact-time">

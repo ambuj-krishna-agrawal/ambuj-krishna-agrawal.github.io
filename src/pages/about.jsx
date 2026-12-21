@@ -1,27 +1,21 @@
 import React, { useEffect } from "react";
-import { Helmet } from "react-helmet";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faEnvelope, faGraduationCap } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
 
 import NavBar from "../components/common/navBar";
 import Footer from "../components/common/footer";
+import Seo from "../components/common/seo";
 
-import { PROFILE, ABOUT, seoFor } from "../lib/content";
+import { PROFILE, ABOUT } from "../lib/content";
 
 import "./styles/about.css";
 
 const About = () => {
 	useEffect(() => { window.scrollTo(0, 0); }, []);
-	const s = seoFor("about");
-
 	return (
 		<>
-			<Helmet>
-				<title>{s.title}</title>
-				<meta name="description" content={s.description} />
-				<meta name="keywords" content={(s.keywords || []).join(", ")} />
-			</Helmet>
+			<Seo page="about" path="/about" />
 
 			<div className="page-content">
 				<NavBar active="about" />

@@ -13,7 +13,6 @@ const labelForLink = (url) => {
 
 const SelectedProject = ({ project }) => (
 	<article id={`entry-${project.id}`} className="sp-card stripe-ember">
-		{project.tag && <span className="sp-tag">{project.tag}</span>}
 		<div className="sp-top">
 			{project.logo && (
 				<span className="sp-logo">
@@ -21,6 +20,7 @@ const SelectedProject = ({ project }) => (
 				</span>
 			)}
 			<span className="sp-company">{project.company}</span>
+			{project.tag && <span className="sp-tag">{project.tag}</span>}
 		</div>
 		<h3 className="sp-title serif">{project.title}</h3>
 		<p className="sp-description">{project.description}</p>

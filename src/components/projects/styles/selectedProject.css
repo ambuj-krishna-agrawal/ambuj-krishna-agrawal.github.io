@@ -15,9 +15,8 @@
 }
 
 .sp-tag {
-	position: absolute;
-	top: 16px;
-	right: 16px;
+	margin-left: auto;
+	flex-shrink: 0;
 	font-size: 0.72rem;
 	padding: 4px 10px;
 	background: var(--ember-soft);
@@ -33,7 +32,6 @@
 	display: flex;
 	align-items: center;
 	gap: 10px;
-	padding-right: 88px; /* leave room for tag */
 	min-height: 34px;
 }
 .sp-logo {
@@ -53,6 +51,7 @@
 	text-transform: uppercase;
 	color: var(--ink-mute);
 	font-weight: 600;
+	line-height: 1.45;
 }
 
 .sp-title {

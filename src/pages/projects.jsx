@@ -1,8 +1,7 @@
 import React, { useEffect } from "react";
-import { Helmet } from "react-helmet";
-
 import NavBar from "../components/common/navBar";
 import Footer from "../components/common/footer";
+import Seo from "../components/common/seo";
 import SelectedProject from "../components/projects/selectedProject";
 import ArchiveList from "../components/projects/archiveList";
 import Reveal from "../components/common/reveal";
@@ -10,7 +9,6 @@ import Reveal from "../components/common/reveal";
 import {
 	DEV_PROJECTS_SELECTED,
 	DEV_PROJECTS_ARCHIVE,
-	seoFor,
 } from "../lib/content";
 
 import "./styles/projects.css";
@@ -18,15 +16,9 @@ import "./styles/projects.css";
 const Projects = () => {
 	useEffect(() => { window.scrollTo(0, 0); }, []);
 
-	const s = seoFor("projects");
-
 	return (
 		<>
-			<Helmet>
-				<title>{s.title}</title>
-				<meta name="description" content={s.description} />
-				<meta name="keywords" content={(s.keywords || []).join(", ")} />
-			</Helmet>
+			<Seo page="projects" path="/projects" />
 
 			<div className="page-content">
 				<NavBar active="projects" />

@@ -5,30 +5,81 @@
 		<link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="theme-color" content="#f6efe4" />
-		<title>Ambuj Krishna Agrawal</title>
+		<title>Ambuj Krishna Agrawal — Machine Learning Engineer</title>
 		<meta
 			name="description"
-			content="Machine Learning Engineer at Snowflake. Portfolio, research, and AI products."
+			content="Ambuj Krishna Agrawal is a Machine Learning Engineer at Snowflake in Menlo Park. Research, AI products, and engineering work on agents and evaluation."
 		/>
+		<meta name="author" content="Ambuj Krishna Agrawal" />
+		<meta name="robots" content="index, follow" />
+		<meta
+			name="keywords"
+			content="Ambuj Krishna Agrawal, Machine Learning Engineer, Snowflake, CMU, LLM Evaluation, AI Agents"
+		/>
+		<link rel="canonical" href="https://ambuj-krishna-agrawal.github.io/" />
+		<link rel="sitemap" type="application/xml" href="https://ambuj-krishna-agrawal.github.io/sitemap.xml" />
 
 		<!-- Social preview -->
 		<meta property="og:type" content="website" />
+		<meta property="og:locale" content="en_US" />
+		<meta property="og:site_name" content="Ambuj Krishna Agrawal" />
 		<meta property="og:title" content="Ambuj Krishna Agrawal — Machine Learning Engineer" />
 		<meta
 			property="og:description"
-			content="Machine Learning Engineer at Snowflake. Portfolio, research, and AI products."
+			content="Ambuj Krishna Agrawal is a Machine Learning Engineer at Snowflake in Menlo Park. Research, AI products, and engineering work on agents and evaluation."
 		/>
 		<meta property="og:url" content="https://ambuj-krishna-agrawal.github.io/" />
 		<meta property="og:image" content="https://ambuj-krishna-agrawal.github.io/og.png" />
 		<meta property="og:image:width" content="1200" />
 		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content="Ambuj Krishna Agrawal — Machine Learning Engineer" />
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:title" content="Ambuj Krishna Agrawal — Machine Learning Engineer" />
 		<meta
 			name="twitter:description"
-			content="Machine Learning Engineer at Snowflake. Portfolio, research, and AI products."
+			content="Ambuj Krishna Agrawal is a Machine Learning Engineer at Snowflake in Menlo Park. Research, AI products, and engineering work on agents and evaluation."
 		/>
 		<meta name="twitter:image" content="https://ambuj-krishna-agrawal.github.io/og.png" />
+		<meta name="twitter:image:alt" content="Ambuj Krishna Agrawal — Machine Learning Engineer" />
+
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "WebSite",
+				"name": "Ambuj Krishna Agrawal",
+				"url": "https://ambuj-krishna-agrawal.github.io/",
+				"description": "Machine Learning Engineer at Snowflake in Menlo Park. Research, AI products, and engineering work on agents and evaluation.",
+				"inLanguage": "en-US",
+				"author": { "@type": "Person", "name": "Ambuj Krishna Agrawal" }
+			}
+		</script>
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "Person",
+				"name": "Ambuj Krishna Agrawal",
+				"url": "https://ambuj-krishna-agrawal.github.io/",
+				"image": "https://ambuj-krishna-agrawal.github.io/about.jpg",
+				"jobTitle": "Machine Learning Engineer",
+				"worksFor": { "@type": "Organization", "name": "Snowflake" },
+				"alumniOf": [
+					{ "@type": "CollegeOrUniversity", "name": "Carnegie Mellon University" },
+					{ "@type": "CollegeOrUniversity", "name": "Indian Institute of Information Technology, Allahabad" }
+				],
+				"email": "mailto:ambujagrawal741@gmail.com",
+				"address": {
+					"@type": "PostalAddress",
+					"addressLocality": "Menlo Park",
+					"addressRegion": "CA",
+					"addressCountry": "US"
+				},
+				"sameAs": [
+					"https://github.com/ambuj-krishna-agrawal",
+					"https://www.linkedin.com/in/ambuj-krishna-agrawal",
+					"https://scholar.google.com/citations?user=o2Ozcu4AAAAJ&hl=en"
+				]
+			}
+		</script>
 
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -53,11 +104,31 @@
 						l.pathname.slice(0, -1) + decoded + l.hash
 					);
 				}
+				if (l.hash && l.hash.indexOf("#/") === 0) {
+					window.history.replaceState(null, null, l.hash.slice(1) + l.search);
+				}
 			})(window.location);
 		</script>
 	</head>
 	<body>
-		<noscript>You need to enable JavaScript to run this app.</noscript>
+		<noscript>
+			<h1>Ambuj Krishna Agrawal</h1>
+			<p>Machine Learning Engineer at Snowflake in Menlo Park. I work on agents, evaluation, and the systems around them.</p>
+			<p>
+				<a href="/">Home</a> ·
+				<a href="/articles">Research</a> ·
+				<a href="/mlprojects">AI Products</a> ·
+				<a href="/projects">Engineering</a> ·
+				<a href="/about">About</a> ·
+				<a href="/contact">Contact</a> ·
+				<a href="/Resume.pdf">Résumé</a>
+			</p>
+			<p>
+				<a href="https://scholar.google.com/citations?user=o2Ozcu4AAAAJ&amp;hl=en">Google Scholar</a> ·
+				<a href="https://github.com/ambuj-krishna-agrawal">GitHub</a> ·
+				<a href="https://www.linkedin.com/in/ambuj-krishna-agrawal">LinkedIn</a>
+			</p>
+		</noscript>
 		<div id="root"></div>
 	</body>
 </html>

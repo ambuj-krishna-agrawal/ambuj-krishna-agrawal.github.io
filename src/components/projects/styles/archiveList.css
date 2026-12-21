@@ -17,6 +17,12 @@
 	font-family: var(--font-body);
 }
 .archive-chip:hover { color: var(--ember); border-color: var(--ember); }
+@media (max-width: 800px) {
+	.archive-chip {
+		padding: 8px 14px;
+		min-height: 36px;
+	}
+}
 .archive-chip.is-active {
 	background: var(--ember-soft);
 	color: var(--ember);

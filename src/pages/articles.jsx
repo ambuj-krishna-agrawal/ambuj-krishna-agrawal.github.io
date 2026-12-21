@@ -1,19 +1,16 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Helmet } from "react-helmet";
-
 import NavBar from "../components/common/navBar";
 import Footer from "../components/common/footer";
+import Seo from "../components/common/seo";
 import ResearchEntry from "../components/articles/researchEntry";
 import Reveal from "../components/common/reveal";
 
-import { RESEARCH, seoFor } from "../lib/content";
+import { RESEARCH } from "../lib/content";
 
 import "./styles/articles.css";
 
 const Articles = () => {
 	useEffect(() => { window.scrollTo(0, 0); }, []);
-
-	const s = seoFor("research");
 
 	const categories = useMemo(() => {
 		const seen = new Set();
@@ -32,11 +29,25 @@ const Articles = () => {
 
 	return (
 		<>
-			<Helmet>
-				<title>{s.title}</title>
-				<meta name="description" content={s.description} />
-				<meta name="keywords" content={(s.keywords || []).join(", ")} />
-			</Helmet>
+			<Seo
+				page="research"
+				path="/articles"
+				jsonLd={{
+					"@context": "https://schema.org",
+					"@type": "ItemList",
+					name: "Research by Ambuj Krishna Agrawal",
+					itemListElement: RESEARCH.filter((r) => r.link).map((r, i) => ({
+						"@type": "ListItem",
+						position: i + 1,
+						item: {
+							"@type": "ScholarlyArticle",
+							name: r.title,
+							url: r.link,
+							author: r.authors || "Ambuj Krishna Agrawal",
+						},
+					})),
+				}}
+			/>
 
 			<div className="page-content">
 				<NavBar active="articles" />
