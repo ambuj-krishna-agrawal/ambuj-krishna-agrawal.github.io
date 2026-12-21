@@ -58,6 +58,11 @@ const About = () => {
 								<a className="about-contact-line" href={PROFILE.socials.github} target="_blank" rel="noreferrer">
 									<FontAwesomeIcon icon={faGithub} /> GitHub
 								</a>
+								{PROFILE.socials.scholar && (
+									<a className="about-contact-line" href={PROFILE.socials.scholar} target="_blank" rel="noreferrer">
+										Scholar
+									</a>
+								)}
 								{PROFILE.socials.topmate && (
 									<a className="about-contact-line" href={PROFILE.socials.topmate} target="_blank" rel="noreferrer">
 										<span className="about-contact-img"><img src="/topmate.png" alt="" /></span> Book a call — Topmate

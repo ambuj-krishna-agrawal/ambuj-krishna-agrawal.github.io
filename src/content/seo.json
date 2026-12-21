@@ -1,18 +1,18 @@
 {
   "home": {
-    "title": "Ambuj Krishna Agrawal — ML Researcher & AI Builder",
-    "description": "ML researcher at CMU LTI (LLM eval, RAG, agents) with 3+ years of backend at CRED and LinkedIn. Portfolio, research and AI products.",
-    "keywords": ["Ambuj Krishna Agrawal", "ML Researcher", "AI Builder", "CMU LTI", "LLM Evaluation"]
+    "title": "Ambuj Krishna Agrawal — Machine Learning Engineer",
+    "description": "Machine Learning Engineer at Snowflake. Portfolio, research, and AI products.",
+    "keywords": ["Ambuj Krishna Agrawal", "Machine Learning Engineer", "Snowflake", "CMU", "LLM Evaluation"]
   },
   "about": {
     "title": "About — Ambuj Krishna Agrawal",
-    "description": "About Ambuj: ML researcher, engineer, and builder — background, interests and how to reach me.",
-    "keywords": ["Ambuj", "About", "ML Researcher"]
+    "description": "About Ambuj: Machine Learning Engineer, researcher, and builder — background, interests and how to reach me.",
+    "keywords": ["Ambuj", "About", "Machine Learning Engineer"]
   },
   "research": {
     "title": "Research — Ambuj Krishna Agrawal",
-    "description": "Chronological collection of research projects across LLM evaluation, speech, RAG, agents and vision.",
-    "keywords": ["ML Research", "LLM Evaluation", "RAG", "Agents", "Speech"]
+    "description": "Research projects across LLM evaluation, speech, agents, and earlier vision work.",
+    "keywords": ["ML Research", "LLM Evaluation", "Agents", "Speech"]
   },
   "ai-products": {
     "title": "AI Products — Ambuj Krishna Agrawal",

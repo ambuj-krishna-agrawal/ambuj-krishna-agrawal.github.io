@@ -2,20 +2,21 @@
   "name": "Ambuj Krishna Agrawal",
   "shortName": "Ambuj",
   "siteTitle": "Ambuj Krishna Agrawal",
-  "tagline": "Applied AI Engineer & ML Researcher",
+  "tagline": "Machine Learning Engineer & ML Researcher",
   "email": "ambujagrawal741@gmail.com",
-  "location": "Mountain View, CA",
+  "location": "Menlo Park, CA",
   "timezone": "America/Los_Angeles",
-  "resumeUrl": "https://drive.google.com/file/d/1ZMTYInZLOGM-644TizNRcP4Q2T0TN_Nm/view?usp=sharing",
+  "resumeUrl": "/Resume.pdf",
   "avatar": "/about.jpg",
   "status": {
     "active": true,
-    "label": "Applied AI Engineer @ Snowflake",
-    "detail": "AI agent memory for data analysts"
+    "label": "Machine Learning Engineer @ Snowflake",
+    "detail": "Cortex Sense for personalized agents"
   },
   "socials": {
     "github": "https://github.com/ambuj-krishna-agrawal",
     "linkedin": "https://www.linkedin.com/in/ambuj-krishna-agrawal",
+    "scholar": "https://scholar.google.com/citations?user=o2Ozcu4AAAAJ&hl=en",
     "topmate": "https://topmate.io/ambuj_agrawal11",
     "twitter": "https://twitter.com/aka_saturn",
     "instagram": "https://www.instagram.com/ambujagrawal007"

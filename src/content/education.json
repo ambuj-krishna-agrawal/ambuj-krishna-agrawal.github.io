@@ -2,35 +2,25 @@
   "items": [
     {
       "id": "cmu-miis",
-      "title": "M.S. in Intelligent Information Systems",
-      "institute": "Carnegie Mellon University — Language Technologies Institute, School of Computer Science",
-      "date": "Aug 2024 – Present",
-      "gpa": "3.92 / 4",
+      "title": "Master of Science in Natural Language Processing (AI)",
+      "institute": "Carnegie Mellon University — School of Computer Science",
+      "date": "Aug 2024 – Dec 2025",
       "courses": [
-        "Conversational AI",
-        "AI Venture Studios",
-        "Search Engines & Recommender Systems",
         "Advanced Natural Language Processing",
         "Multimodal Machine Learning",
-        "Introduction to Machine Learning"
+        "Reinforcement Learning",
+        "Search and Recommendation"
       ]
     },
     {
       "id": "iiita-btech",
-      "title": "B.Tech (Honors) in Information Technology",
+      "title": "Bachelor of Technology in Information Technology (Honors)",
       "institute": "Indian Institute of Information Technology, Allahabad",
-      "date": "Jul 2017 – Jun 2021",
-      "gpa": "8.82 / 10",
+      "date": "Jul 2017 – Jul 2021",
       "courses": [
         "Artificial Intelligence",
         "Machine Learning",
-        "Image Processing",
-        "Data Structures",
-        "Algorithms",
-        "Operating Systems",
-        "Computer Networks",
-        "Software Engineering",
-        "Database Management Systems"
+        "Image Processing"
       ]
     }
   ],

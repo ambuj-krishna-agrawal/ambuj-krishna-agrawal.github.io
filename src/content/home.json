@@ -1,42 +1,40 @@
 {
   "greeting": "Hi, I'm Ambuj.",
-  "intro": "Applied AI Engineer at Snowflake, building the memory layer that lets AI agents actually operate on company data. Master's in Machine Learning (NLP) from Carnegie Mellon. Backend engineer for the years before that.",
-  "longIntro": "At Snowflake I'm building representations for AI agent memory — knowledge graphs, extracted skills, table metadata and domain understanding — over structured and unstructured company data. Before that, an MS at CMU LTI working on LLM evaluation and multi-agent memory (MATM); an ML internship at Netflix on speech systems for synthetic dubbing; and years of backend at CRED and LinkedIn. I also build my own AI products on the side (see below).",
+  "intro": "Machine Learning Engineer at Snowflake. I work on agents, evaluation, and the systems around them.",
+  "longIntro": "Lately that has meant helping agents use a company's own knowledge. Before Snowflake I finished an MS at Carnegie Mellon, interned on ML at Netflix, and spent a few years on backend teams at CRED and LinkedIn. I also build small AI products on the side.",
   "highlights": [
     {
       "company": "Snowflake",
       "logo": "/snowflake.png",
       "accent": "ember",
-      "position": "Applied AI Engineer",
+      "position": "Machine Learning Engineer",
       "date": "Jan 2026 – Present",
-      "summary": "Representations for AI agent memory — knowledge graphs, skills, table metadata, domain extraction — over structured & unstructured company data."
+      "summary": "Building Cortex Sense, so agents can use a customer's own knowledge."
     },
     {
-      "company": "CMU LTI",
+      "company": "CMU",
       "logo": "/cmu.svg",
       "accent": "moss",
       "position": "Research Assistant",
-      "date": "Sep 2024 – Jan 2026",
-      "summary": "LLM evaluation with granular human preference feedback under Dr. Fernando Diaz. Co-authored MATM on population-level trajectory sharing across agents.",
-      "impact": "MATM — ALFWorld success 47% → 64%"
+      "date": "Sep 2024 – Dec 2025",
+      "summary": "Research on how people judge model outputs, and on memory shared across agents.",
+      "impact": "EACL 2027 Findings"
     },
     {
       "company": "Netflix",
       "logo": "/netflix.svg",
       "accent": "gold",
       "position": "ML Engineering Intern",
-      "date": "Summer 2025",
-      "summary": "Full-catalog audio retrieval for style / emotion transfer in synthetic dubbing.",
-      "impact": "~13% win rate in human preference for TTS"
+      "date": "May 2025 – Aug 2025",
+      "summary": "Audio retrieval for synthetic dubbing."
     },
     {
       "company": "CRED and LinkedIn",
       "logo": "/cred_1.svg",
       "accent": "stone",
-      "position": "Backend Engineering",
-      "date": "3+ years, 2020 – 2024",
-      "summary": "Bill-payments platform at CRED (5M+ MAU). Account Protection team at LinkedIn.",
-      "impact": "Products shipped to millions"
+      "position": "Software Engineering",
+      "date": "Jul 2021 – Jul 2024",
+      "summary": "Payments at CRED. Login and account security at LinkedIn."
     }
   ]
 }

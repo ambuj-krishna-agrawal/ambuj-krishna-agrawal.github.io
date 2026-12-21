@@ -8,11 +8,10 @@
       "tier": "selected",
       "year": "2026",
       "tag": "1st place",
-      "description": "With team InstaLab at Monomer Bio's 24-hour AI Science Cell Culture Hack, we built CellPilot: an AI agent that closes the loop between a scientist and a 6-axis UR12e robotic arm doing wet-lab cell culture. The agent reasons over live microscopy images and consults Elnora to make real-time decisions — harvest or split when cells are too dense, extend incubation when they're too sparse, and page the scientist immediately on suspected contamination. We also started a digital-twin framework so the workflow can be replayed and generalised across labs, not just this one bench.",
+      "description": "With team InstaLab, we built CellPilot: an agent that watches a cell-culture bench and tells a robotic arm when to harvest, wait, or call a scientist.",
       "outcomes": [
-        "Best Overall (1st prize) at the 24-hour AI Science Cell Culture Hack @ Monomer Bio",
-        "0 → 1 in 24 hours: agent reasoning, microscopy vision, and robotic-arm control loop, live on demo day",
-        "Digital-twin framework started so the workflow can be replayed and adapted to other labs"
+        "1st place at the 24-hour AI Science Cell Culture Hack",
+        "Built and demoed in 24 hours"
       ],
       "link": "https://www.linkedin.com/posts/adenisin_elnora-ai-agent-for-lab-protocols-activity-7439425872790548480-2TXd",
       "keywords": [
@@ -36,12 +35,10 @@
       "tier": "selected",
       "year": "2023",
       "tag": "Product",
-      "description": "Created a new line of product that allows users to buy vouchers and gift cards from various brands and get cashback on them.",
+      "description": "A new product that lets people buy vouchers and gift cards from various brands.",
       "outcomes": [
-        "Increased our revenue by 100k USD per month",
-        "Onboarded 11 merchants in our first launch",
-        "Collaborated across verticals to deliver the product on time",
-        "Added real-time monitoring/tracking of bought products"
+        "Launched with 11 merchants",
+        "Added tracking for purchased products"
       ],
       "keywords": ["CRED", "Vouchers", "Gift Cards"]
     },
@@ -53,11 +50,10 @@
       "tier": "archive",
       "year": "2023",
       "tag": "ML / Product",
-      "description": "Developed a system that predicts the next best action for a user to take in order to maximize their engagement with the CRED ecosystem.",
+      "description": "A system that suggests the next useful action for someone managing a credit card.",
       "outcomes": [
-        "5% increase in user consenting to our cred-product service",
-        "Created heuristics to reduce the time before which a new statement can be found for a user",
-        "Developed heuristics to reduce user anxiety on our home page by answering the question, \"Where is my statement?\""
+        "Helped more users opt into the product",
+        "Made statement status clearer on the home page"
       ],
       "keywords": ["CRED", "Next Best Action", "Credit Card"]
     },
@@ -69,11 +65,9 @@
       "tier": "archive",
       "year": "2023",
       "tag": "Platform",
-      "description": "Developed a platform that allows teams to deploy product configurations in a safe and secure manner.",
+      "description": "A hackathon platform for teams to review and deploy product configs more safely.",
       "outcomes": [
-        "Team stood 3rd in 75+ submissions, scoring ESOPs along with cash",
-        "Estimated savings of approx 500k USD per year for CRED",
-        "Reduced the number of incidents because of human errors while copying stage configs to production"
+        "3rd place among 75+ submissions"
       ],
       "keywords": ["CRED", "Maker-Checker", "Config Deploy", "Hackathon"]
     },
@@ -83,11 +77,11 @@
       "company": "CRED",
       "logo": "/cred_1.svg",
       "tier": "selected",
-      "year": "2022",
+      "year": "2023",
       "tag": "Perf",
-      "description": "Debugged a memory leak in JAVA services running with glibc memory allocator causing fragmentation leading to 100% memory consumption of containers.",
+      "description": "Found and fixed a native memory leak in a set of Java services.",
       "outcomes": [
-        "Many services across CRED saw a decrease of up to 25% in memory consumption"
+        "Lowered hosting cost for those services"
       ],
       "keywords": ["JAVA", "Memory Leak", "glibc", "CRED"]
     },
@@ -99,11 +93,9 @@
       "tier": "archive",
       "year": "2022",
       "tag": "Security",
-      "description": "Changed the encryption signature used to store authentication cookies in the browser used to maintain user sessions.",
+      "description": "Upgraded the signatures on login cookies after comparing security and performance options.",
       "outcomes": [
-        "Team onboarded more than 1000 services across LinkedIn to a new type of tokens",
-        "Addressed a major security vulnerability in the system",
-        "Learnt the importance of benchmarking encryption algorithms and their performance impact on the system"
+        "Stronger cookie signatures in production"
       ],
       "keywords": ["LinkedIn", "Auth Cookies", "Encryption", "Session"]
     },
@@ -115,10 +107,9 @@
       "tier": "archive",
       "year": "2021",
       "tag": "Auth",
-      "description": "Developed the system to securely allow users to sign in with Facebook on LinkedIn.",
+      "description": "Added Facebook sign-in as another way to log in without a password.",
       "outcomes": [
-        "Took care of replay attacks using stolen access tokens",
-        "Resulted in +ve WAU for some countries and certain demographics"
+        "Shipped as a new login option"
       ],
       "keywords": ["LinkedIn", "Sign In", "Facebook", "Replay attacks"]
     },
@@ -130,9 +121,9 @@
       "tier": "archive",
       "year": "2022",
       "tag": "Security",
-      "description": "Worked with web, iOS and Android teams to solutionise the way to stop replay attacks on Sign In with Google.",
+      "description": "Closed a replay issue in the Sign in with Google flow.",
       "outcomes": [
-        "Aligned different platform teams on the way to stop replay attacks"
+        "The same sign-in token could no longer be reused"
       ],
       "keywords": ["LinkedIn", "Sign In", "Google", "Replay attacks"]
     },
@@ -144,9 +135,9 @@
       "tier": "archive",
       "year": "2022",
       "tag": "Product",
-      "description": "Securely stored WhatsApp numbers and used them to run campaigns after getting the permission from the users.",
+      "description": "Stored WhatsApp numbers with user permission and used them for job notifications.",
       "outcomes": [
-        "Major effort to move away from SMS to WhatsApp for all types of notifications (even secure ones)"
+        "Helped move some notifications from SMS to WhatsApp"
       ],
       "keywords": ["LinkedIn", "WhatsApp", "Notifications"]
     },
@@ -159,10 +150,10 @@
       "year": "2021",
       "tag": "Civic",
       "link": "https://github.com/ambuj-krishna-agrawal/OxyTracker",
-      "description": "Project made for Haryana Govt. (India) to track oxygen cylinders during the peak of the covid second wave in India. Facilitated the flow and tracking of cylinders to civilians and doctors from distributors identified by QR code and cylinder number.",
+      "description": "A tracker for oxygen cylinders during the COVID second wave, used to follow cylinders from distributors to people who needed them.",
       "outcomes": [
-        "Product featured in news articles and appreciated",
-        "Resulted in faster delivery of oxygen cylinders to the needy and enhanced tracking of the same"
+        "Featured in news coverage",
+        "Made cylinder delivery easier to follow"
       ],
       "keywords": ["OxyTracker", "COVID", "Haryana", "QR"]
     },
@@ -175,10 +166,9 @@
       "year": "2020",
       "tag": "Education",
       "link": "https://github.com/zerefwayne/learn.ai",
-      "description": "As a part of a hackathon, worked with team to make a platform to help the learning of machine learning in a playful and engaging way where the users can interact with objects to make a customized model and get corresponding PyTorch code in realtime.",
+      "description": "A hackathon playground where students could assemble a small ML model and see the matching PyTorch code.",
       "outcomes": [
-        "Stood top 10 in 300+ submissions for Hack 36 organized by MNNIT Allahabad, India",
-        "Used p5.js to create a playground for the student to play around with models"
+        "Top 10 of 300+ submissions at Hack 36"
       ],
       "keywords": ["learn.ai", "Hackathon", "PyTorch", "p5.js"]
     },
@@ -192,10 +182,9 @@
       "tag": "Media",
       "link": "https://github.com/ambuj-krishna-agrawal/yt-sp-convertor",
       "demo": "https://www.youtube.com/watch?v=xoaOH6OjWFM&list=LL",
-      "description": "Made a platform that converts a YouTube playlist to a Spotify playlist and vice versa. Optimized the searching and mapping algorithm that powered this conversion to give better results than anything in the market.",
+      "description": "A converter between YouTube playlists and Spotify playlists.",
       "outcomes": [
-        "Stood 7th in 250+ submissions for Hack the Mountain 2.0",
-        "Best in class conversion based on a lot of heuristics applied on Spotify data"
+        "7th of 250+ submissions at Hack the Mountain 2.0"
       ],
       "keywords": ["Sync-It", "Spotify", "YouTube", "Playlist"]
     }

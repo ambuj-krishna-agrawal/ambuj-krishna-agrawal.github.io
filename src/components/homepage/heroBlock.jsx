@@ -54,6 +54,16 @@ const HeroBlock = () => (
 				>
 					<FontAwesomeIcon icon={faLinkedin} />
 				</a>
+				{PROFILE.socials.scholar && (
+					<a
+						className="btn-ghost"
+						href={PROFILE.socials.scholar}
+						target="_blank"
+						rel="noreferrer"
+					>
+						Scholar
+					</a>
+				)}
 				{PROFILE.socials.topmate && (
 					<a
 						className="btn-icon btn-icon--img"
