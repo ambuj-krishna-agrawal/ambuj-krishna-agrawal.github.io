@@ -46,10 +46,15 @@
 
 .hero-cta-row {
 	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	margin-top: 6px;
+}
+.hero-cta-group {
+	display: flex;
 	gap: 10px;
 	align-items: center;
 	flex-wrap: wrap;
-	margin-top: 6px;
 }
 
 .btn-primary {
@@ -78,8 +83,8 @@
 .btn-ghost {
 	display: inline-flex;
 	align-items: center;
-	gap: 10px;
-	padding: 12px 18px;
+	gap: 8px;
+	padding: 12px 16px;
 	border-radius: 999px;
 	background: transparent;
 	color: var(--ink);
@@ -95,29 +100,9 @@
 	color: var(--ember);
 	background: var(--ember-soft);
 }
-
-.btn-icon {
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	width: 44px;
-	height: 44px;
-	box-sizing: border-box;
-	border-radius: 50%;
-	background: var(--bg-elev);
-	color: var(--ink-soft);
-	border: 1px solid var(--card-border);
-	font-size: 1.1rem;
-}
-.btn-icon:hover {
-	background: var(--ember-soft);
-	color: var(--ember);
-	transform: translateY(-2px);
-}
-.btn-icon--img { padding: 0; overflow: hidden; }
-.btn-icon--img img {
-	width: 22px;
-	height: 22px;
+.btn-ghost-img {
+	width: 16px;
+	height: 16px;
 	object-fit: contain;
 	display: block;
 }
@@ -188,9 +173,8 @@
 	.hero-portrait-caption { text-align: center; }
 	.hero-greeting { font-size: clamp(2.4rem, 10vw, 3.4rem); }
 
-	/* Keep every action visible on phones and tablets. A hidden sideways
-	   scroll was clipping Scholar and Topmate on narrow screens. */
-	.hero-cta-row {
+	/* Keep every action visible on phones and tablets. */
+	.hero-cta-group {
 		flex-wrap: wrap;
 		overflow: visible;
 	}

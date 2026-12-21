@@ -20,62 +20,62 @@ const HeroBlock = () => (
 			<p className="hero-longintro">{HOME.longIntro}</p>
 
 			<div className="hero-cta-row">
-				{PROFILE.resumeUrl && (
-					<a
-						className="btn-primary"
-						href={PROFILE.resumeUrl}
-						target="_blank"
-						rel="noreferrer"
-					>
-						<FontAwesomeIcon icon={faEye} /> Résumé
-					</a>
-				)}
-				<a
-					className="btn-ghost"
-					href={`mailto:${PROFILE.email}`}
-				>
-					<FontAwesomeIcon icon={faEnvelope} /> Email
-				</a>
-				<a
-					className="btn-icon"
-					href={PROFILE.socials.github}
-					target="_blank"
-					rel="noreferrer"
-					aria-label="GitHub"
-				>
-					<FontAwesomeIcon icon={faGithub} />
-				</a>
-				<a
-					className="btn-icon"
-					href={PROFILE.socials.linkedin}
-					target="_blank"
-					rel="noreferrer"
-					aria-label="LinkedIn"
-				>
-					<FontAwesomeIcon icon={faLinkedin} />
-				</a>
-				{PROFILE.socials.scholar && (
+				<div className="hero-cta-group">
+					{PROFILE.resumeUrl && (
+						<a
+							className="btn-primary"
+							href={PROFILE.resumeUrl}
+							target="_blank"
+							rel="noreferrer"
+						>
+							<FontAwesomeIcon icon={faEye} /> Résumé
+						</a>
+					)}
 					<a
 						className="btn-ghost"
-						href={PROFILE.socials.scholar}
-						target="_blank"
-						rel="noreferrer"
+						href={`mailto:${PROFILE.email}`}
 					>
-						<FontAwesomeIcon icon={faGraduationCap} /> Scholar
+						<FontAwesomeIcon icon={faEnvelope} /> Email
 					</a>
-				)}
-				{PROFILE.socials.topmate && (
+				</div>
+				<div className="hero-cta-group">
 					<a
-						className="btn-icon btn-icon--img"
-						href={PROFILE.socials.topmate}
+						className="btn-ghost"
+						href={PROFILE.socials.github}
 						target="_blank"
 						rel="noreferrer"
-						aria-label="Topmate — book a call"
-						title="Topmate — book a call"
 					>
-						<img src="/topmate.png" alt="Topmate" />
+						<FontAwesomeIcon icon={faGithub} /> GitHub
 					</a>
-				)}
+					<a
+						className="btn-ghost"
+						href={PROFILE.socials.linkedin}
+						target="_blank"
+						rel="noreferrer"
+					>
+						<FontAwesomeIcon icon={faLinkedin} /> LinkedIn
+					</a>
+					{PROFILE.socials.scholar && (
+						<a
+							className="btn-ghost"
+							href={PROFILE.socials.scholar}
+							target="_blank"
+							rel="noreferrer"
+						>
+							<FontAwesomeIcon icon={faGraduationCap} /> Scholar
+						</a>
+					)}
+					{PROFILE.socials.topmate && (
+						<a
+							className="btn-ghost"
+							href={PROFILE.socials.topmate}
+							target="_blank"
+							rel="noreferrer"
+						>
+							<img className="btn-ghost-img" src="/topmate.png" alt="" /> Topmate
+						</a>
+					)}
+				</div>
 			</div>
 		</div>
 
