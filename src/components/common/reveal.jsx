@@ -27,7 +27,7 @@ const Reveal = ({
 		<Tag
 			ref={ref}
 			className={`reveal ${visible ? "reveal-in" : ""} ${className}`}
-			style={{ ...style, transitionDelay: `${Math.min(delay, 40)}ms` }}
+			style={{ ...style, transitionDelay: `${Math.min(delay, 80)}ms` }}
 			{...rest}
 		>
 			{children}
